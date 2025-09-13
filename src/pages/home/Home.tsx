@@ -1,3 +1,4 @@
+import ListaCategoria from "../../components/produto/listaproduto/ListaProduto"
 
 
 function Home() {
@@ -19,10 +20,12 @@ function Home() {
                         <img
                             src='./src/assets/bghome.jpg'
                             alt='Image Page Home'
+                            className="w-2/3"
                         />
                     </div>
                 </div>
             </div>
+             <ListaCategoria />
         </>
     )
 }
